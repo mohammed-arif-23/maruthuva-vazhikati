@@ -1,2 +1,6 @@
 .playwright-cli/
 .DS_Store
+
+node_modules/
+.next/
+out/
