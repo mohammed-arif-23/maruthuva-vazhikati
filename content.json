@@ -1,0 +1,35 @@
+{
+  "en": {
+    "brand":"Maruthuva Vazhikati","otherBrand":"மருத்துவ வழிகாட்டி","otherLang":"ta","langLabel":"தமிழ்",
+    "title":"Orthopaedic Guidance in Salem | Maruthuva Vazhikati",
+    "description":"Maruthuva Vazhikati helps Salem families navigate orthopaedic appointments, diagnostics, follow-up and rehabilitation in Tamil and English.",
+    "location":"Salem, Tamil Nadu","servicesNav":"Areas of care","processNav":"How we help","faqNav":"FAQs","cta":"Plan an enquiry",
+    "headline":"Find your next step in orthopaedic care.",
+    "intro":"From a first specialist visit to follow-up and rehabilitation, we help families in Salem understand the process and coordinate the practical details in Tamil or English.",
+    "photoAlt":"Illustration of a clinician explaining a knee model to an older woman in a sari.",
+    "caption":"Illustrative consultation scene",
+    "areasTitle":"From bones to joints","areasIntro":"Explore the kinds of orthopaedic care we can help you navigate.",
+    "areas":[["Knee & hip","Specialist appointment support for knee or hip concerns and joint replacement consultations."],["Back & spine","Help arranging a specialist visit for back or neck concerns and follow-up care."],["Shoulder, hand & foot","Appointment coordination for shoulder, hand, wrist, foot and ankle concerns."],["Sports injuries","Help arranging an orthopaedic consultation and coordinating recommended rehabilitation."],["Fracture follow-up","Support arranging scheduled reviews after initial treatment for a fracture or injury."],["Physiotherapy & recovery","Help organising physiotherapy appointments and planning post-operative follow-up."]],
+    "processTitle":"How we help","steps":[["Tell us what you need","Choose the kind of appointment or follow-up you want help with."],["Plan your next visit","Get help with booking, visit details and what to bring."],["Arrange follow-up","Get help scheduling reviews or rehabilitation recommended by your care team."]],
+    "faqTitle":"Questions before you begin",
+    "faqs":[["Who provides medical advice?","Your treating doctor or qualified healthcare professional handles diagnosis and treatment decisions. Maruthuva Vazhikati helps with appointments and practical coordination."],["Can I choose my own doctor or hospital?","Yes. You can request help coordinating with a provider you already know. Availability and appointment confirmation depend on the provider."],["Can I ask for help in Tamil?","Yes. The service is designed to support patients and families in Tamil and English."]],
+    "enquiryTitle":"What would you like help with?","enquiryIntro":"Choose an area of care and the type of support you need to prepare an enquiry.",
+    "areaLabel":"Area of care","helpLabel":"Type of support","pick":"Choose an option","support":["Specialist appointment","Diagnostic appointment","Follow-up visit","Physiotherapy appointment"],"draft":"Prepare enquiry","copy":"Copy enquiry","copied":"Copied","preview":"Your enquiry is prepared on this device. Contact routing is pending confirmation.","message":"Hello Maruthuva Vazhikati. I would like help with","clinical":"For an urgent injury or a medical emergency, seek emergency care immediately.","skip":"Skip to content"
+  },
+  "ta": {
+    "brand":"மருத்துவ வழிகாட்டி","otherBrand":"Maruthuva Vazhikati","otherLang":"en","langLabel":"English",
+    "title":"சேலத்தில் எலும்பியல் மருத்துவ வழிகாட்டுதல் | மருத்துவ வழிகாட்டி",
+    "description":"சேலம் குடும்பங்களுக்கு எலும்பியல் மருத்துவர் சந்திப்பு, பரிசோதனை, தொடர் சிகிச்சை மற்றும் மறுவாழ்வு சேவைகளை ஒருங்கிணைக்க உதவுகிறோம்.",
+    "location":"சேலம், தமிழ்நாடு","servicesNav":"எலும்பியல் பிரிவுகள்","processNav":"எப்படி உதவுகிறோம்","faqNav":"கேள்விகள்","cta":"உதவிக்கான கோரிக்கையைத் தயாரிக்க",
+    "headline":"எலும்பியல் சிகிச்சைக்கு அடுத்த படி என்ன?",
+    "intro":"சிறப்பு மருத்துவரைச் சந்திப்பது முதல் தொடர் சிகிச்சை, மறுவாழ்வு வரை, சேலம் குடும்பங்களுக்கு அடுத்த படியைப் புரிந்துகொள்ளவும் சந்திப்புகளை ஒருங்கிணைக்கவும் தமிழ் அல்லது ஆங்கிலத்தில் உதவுகிறோம்.",
+    "photoAlt":"புடவை அணிந்த மூதாட்டிக்கு மருத்துவர் முழங்கால் மாதிரியை விளக்கும் காட்சி.",
+    "caption":"விளக்கத்திற்கான மாதிரிக் காட்சி",
+    "areasTitle":"எலும்பு முதல் மூட்டு வரை","areasIntro":"எந்தெந்த எலும்பியல் சேவைகளை அணுக உதவுகிறோம் என்பதைப் பாருங்கள்.",
+    "areas":[["முழங்கால் மற்றும் இடுப்பு","முழங்கால், இடுப்புப் பிரச்சினைகள் மற்றும் மூட்டு மாற்று அறுவைச் சிகிச்சை குறித்த ஆலோசனைக்கு மருத்துவர் சந்திப்பை ஏற்பாடு செய்ய உதவி."],["முதுகு மற்றும் முதுகுத்தண்டு","முதுகு அல்லது கழுத்துப் பிரச்சினைகளுக்குச் சிறப்பு மருத்துவரைச் சந்திக்கவும் தொடர் சந்திப்புகளை ஏற்பாடு செய்யவும் உதவி."],["தோள், கை மற்றும் பாதம்","தோள், கை, மணிக்கட்டு, பாதம் மற்றும் கணுக்கால் பிரச்சினைகளுக்கு மருத்துவர் சந்திப்பை ஒருங்கிணைத்தல்."],["விளையாட்டுக் காயங்கள்","எலும்பியல் மருத்துவர் சந்திப்பையும் பரிந்துரைக்கப்பட்ட மறுவாழ்வு சேவையையும் ஒருங்கிணைக்க உதவி."],["எலும்பு முறிவுக்குப் பிந்தைய பராமரிப்பு","எலும்பு முறிவு அல்லது காயத்திற்கான ஆரம்ப சிகிச்சைக்குப் பிறகு தொடர் சந்திப்புகளை ஏற்பாடு செய்ய உதவி."],["இயன்முறை சிகிச்சை மற்றும் மீட்பு","இயன்முறை சிகிச்சை மற்றும் அறுவைச் சிகிச்சைக்குப் பிந்தைய சந்திப்புகளை ஏற்பாடு செய்ய உதவி."]],
+    "processTitle":"எப்படி உதவுகிறோம்","steps":[["தேவையைத் தெரிவியுங்கள்","எந்த வகைச் சந்திப்பு அல்லது தொடர் பராமரிப்புக்கு உதவி வேண்டும் என்பதைத் தேர்ந்தெடுங்கள்."],["அடுத்த சந்திப்பைத் திட்டமிடுங்கள்","முன்பதிவு, சந்திப்பு விவரங்கள், உடன் கொண்டுவர வேண்டியவை ஆகியவற்றுக்கான வழிகாட்டுதல்."],["தொடர் பராமரிப்பை ஒருங்கிணையுங்கள்","உங்கள் மருத்துவக் குழு பரிந்துரைக்கும் தொடர் சந்திப்பு அல்லது மறுவாழ்வை ஏற்பாடு செய்ய உதவி."]],
+    "faqTitle":"தொடங்கும் முன் தெரிந்துகொள்ள","faqs":[["மருத்துவ ஆலோசனையை யார் வழங்குவார்கள்?","நோயறிதல் மற்றும் சிகிச்சை முடிவுகளைத் தகுதியான மருத்துவ நிபுணரே மேற்கொள்வார். மருத்துவ வழிகாட்டி சந்திப்புகளையும் அதற்கான ஏற்பாடுகளையும் ஒருங்கிணைக்க உதவுகிறது."],["எனது மருத்துவர் அல்லது மருத்துவமனையை நானே தேர்ந்தெடுக்கலாமா?","ஆம். நீங்கள் தேர்வு செய்த மருத்துவர் அல்லது மருத்துவமனையுடன் சந்திப்பை ஒருங்கிணைக்க உதவி கேட்கலாம். நேரம் கிடைப்பதும் சந்திப்பை உறுதி செய்வதும் அவர்களைப் பொறுத்தது."],["தமிழில் உதவி கேட்கலாமா?","ஆம். நோயாளிகளும் குடும்பத்தினரும் தமிழ் அல்லது ஆங்கிலத்தில் உதவி பெறும் வகையில் இந்தச் சேவை வடிவமைக்கப்பட்டுள்ளது."]],
+    "enquiryTitle":"எதற்கு உதவி வேண்டும்?","enquiryIntro":"கோரிக்கையைத் தயாரிக்க எலும்பியல் பிரிவையும் தேவையான உதவியையும் தேர்ந்தெடுங்கள்.",
+    "areaLabel":"எலும்பியல் பிரிவு","helpLabel":"உதவி வகை","pick":"தேர்ந்தெடுங்கள்","support":["சிறப்பு மருத்துவர் சந்திப்பு","பரிசோதனை முன்பதிவு","தொடர் சந்திப்பு","இயன்முறை சிகிச்சை சந்திப்பு"],"draft":"கோரிக்கையைத் தயாரிக்க","copy":"கோரிக்கையை நகலெடுக்க","copied":"நகலெடுக்கப்பட்டது","preview":"உங்கள் கோரிக்கை இந்தச் சாதனத்தில் தயாராகியுள்ளது. தொடர்பு வழி இன்னும் உறுதி செய்யப்படவில்லை.","message":"வணக்கம் மருத்துவ வழிகாட்டி. எனக்கு உதவி தேவை","clinical":"அவசரக் காயம் அல்லது மருத்துவ அவசரநிலை ஏற்பட்டால் உடனடியாக அவசர மருத்துவச் சேவையை அணுகுங்கள்.","skip":"உள்ளடக்கத்திற்குச் செல்ல"
+  }
+}
