@@ -6,52 +6,112 @@
     "title": "Medical Guidance & Patient Support | Maruthuva Vazhikati",
     "description": "Your hometown guide to your medical journey. Explore specialties, plan appointments and follow-ups, or become a healthcare facilitator.",
     "tagline": "Your hometown guide to your medical journey.",
-    "intro": "From finding the right department to planning a follow-up, get practical guidance in Tamil or English.",
+    "intro": "Prepare for a specialist visit, seek a second opinion or plan what happens after discharge. Start with a medical guide in Salem, in Tamil or English.",
     "heroAlt": "A patient guide explains appointment details to a patient using a notebook.",
     "location": "Salem, Tamil Nadu",
     "skip": "Skip to content",
-    "nav": ["Home", "About us", "Services", "Specialties", "Help", "Contact"],
+    "nav": [
+      "Home",
+      "About us",
+      "Services",
+      "Specialties",
+      "Help",
+      "Contact"
+    ],
     "customers": "For Customers",
-    "customerText": "Explore departments, work out what to bring and prepare an enquiry for your next appointment.",
+    "customerText": "Have a referral, a report or a question about where to go? Start by choosing the kind of care you need.",
     "customerAction": "Plan your care",
     "facilitators": "For Facilitators",
-    "facilitatorText": "Help people in your community navigate appointments, diagnostics and follow-up care.",
+    "facilitatorText": "Help families in your area prepare for specialist visits, coordinate appointments and keep track of follow-ups.",
     "partnerAction": "Become a healthcare facilitator",
-    "aboutText": "A medical journey often spans more than one appointment. Knowing which department to contact, what the clinic needs and when to follow up can make each step easier for patients and families.",
-    "vision": ["Our vision", "Make healthcare easier to navigate from every hometown."],
-    "mission": ["Our mission", "Give patients and families practical, local-language guidance as they move between clinics, diagnostics and follow-up care."],
+    "aboutText": "After a clinic visit, families may need to find a specialist, arrange a test or plan an admission. A medical guide can help them organise their questions, compare practical details and confirm arrangements with the provider.",
+    "vision": [
+      "Our vision",
+      "Make healthcare easier to navigate from every hometown."
+    ],
+    "mission": [
+      "Our mission",
+      "Give patients and families practical, local-language guidance as they move between clinics, diagnostics and follow-up care."
+    ],
     "workflow": "Your patient journey",
     "steps": [
-      ["Start with a clinic", "Ask your clinic for the next appointment, referral or follow-up instructions."],
-      ["Speak to a medical guide", "Get help identifying the department, preparing documents and organising your visit."],
-      ["Attend your appointment", "Confirm the date, location and what to bring with the clinic or provider."],
-      ["Keep track of follow-ups", "Set a reminder for your next appointment, test or review."]
+      [
+        "Start with your clinic",
+        "Keep your referral and relevant reports together. Write down what your clinic asked you to do next."
+      ],
+      [
+        "Speak to a medical guide",
+        "Identify the department to contact and prepare questions for a first visit or second opinion."
+      ],
+      [
+        "Confirm your visit",
+        "Ask the provider about availability, the expected charges and what to bring. Confirm any admission or travel details before making arrangements."
+      ],
+      [
+        "Plan your follow-up",
+        "Keep the next review date and instructions from your care team together. Set a reminder for the visit or test."
+      ]
     ],
     "services": [
-      ["Guidance for your medical journey", "Find the relevant department, prepare questions and check what to bring."],
-      ["Healthcare facilitators", "Get help coordinating appointments and the practical details between visits."],
-      ["Diagnostics", "Prepare for booking a test or scan requested by your care team. Confirm preparation and reporting times with the diagnostic centre."],
-      ["International medical tourism", "Plan cross-border care enquiries around provider availability, document requirements, travel and follow-up arrangements."],
-      ["Elder care", "Help families prepare for visits and coordinate transport, caregiver involvement and follow-up."],
-      ["Patient care follow-ups", "Set a reminder for your next visit, test or review, with an option to snooze or mark it complete."]
+      [
+        "Guidance for your medical journey",
+        "Identify the department to contact, organise reports and prepare for a consultation or second opinion."
+      ],
+      [
+        "Healthcare facilitators",
+        "Confirm appointment details with the provider and plan what to bring if admission is advised."
+      ],
+      [
+        "Diagnostics",
+        "Prepare for booking a test or scan requested by your care team. Confirm preparation and reporting times with the diagnostic centre."
+      ],
+      [
+        "International medical tourism",
+        "Prepare a cross-border care enquiry. Ask the provider about dates, estimated charges, records, accommodation and follow-up before booking travel."
+      ],
+      [
+        "Elder care",
+        "Help families prepare for visits and coordinate transport, caregiver involvement and follow-up."
+      ],
+      [
+        "Patient care follow-ups",
+        "Set a reminder for your next visit, test or review, with an option to snooze or mark it complete."
+      ]
     ],
     "reminderAction": "Set a follow-up reminder",
     "specialtyTitle": "Specialties we provide guidance for",
-    "specialtyIntro": "Browse departments and examples of diseases and disorders covered in multi-specialty care in India and abroad.",
+    "specialtyIntro": "Find the department to ask about when planning a consultation, a second opinion or a follow-up. Search by department or health topic in English or Tamil.",
     "search": "Search departments, diseases or disorders",
     "noResults": "No matching specialties. Try a different department or condition.",
     "sources": "Health topics reference",
     "partnerTitle": "Become a healthcare facilitator",
     "partnerIntro": "Join the partner programme to help people in your area navigate appointments and follow-ups.",
-    "partnerSteps": ["Tell us where you work and the languages you speak.", "Discuss the patients you support and the coordination you can offer.", "Agree on how to handle appointment updates and follow-up requests."],
+    "partnerSteps": [
+      "Tell us where you work and the languages you speak.",
+      "Discuss the patients you support and the coordination you can offer.",
+      "Agree on how to handle appointment updates and follow-up requests."
+    ],
     "associates": "Our associate partners",
     "associateText": "The programme is for clinics, hospitals, diagnostic centres and local healthcare facilitators. Ask about collaborating in your area.",
     "partnerDraft": "Prepare partner enquiry",
     "helpTitle": "How can we help?",
     "faqs": [
-      ["Can I start after a clinic visit?", "Yes. Keep the next appointment or referral details handy when preparing an enquiry."],
-      ["Can I choose my own clinic or hospital?", "Yes. Share your preferred provider when discussing the visit and confirm availability with them."],
-      ["How does the reminder work?", "This browser shows a follow-up alert while the site is open. Snooze it for 10 minutes or mark it complete."]
+      [
+        "Can I start after a clinic visit?",
+        "Yes. Keep the next appointment or referral details handy when preparing an enquiry."
+      ],
+      [
+        "Can I choose my own clinic or hospital?",
+        "Yes. Share your preferred provider when discussing the visit and confirm availability with them."
+      ],
+      [
+        "Can I prepare for a second opinion?",
+        "Yes. Gather the referral, recent reports and current medication list. Write down the decisions you want to discuss and ask the provider what else they need."
+      ],
+      [
+        "How does the reminder work?",
+        "This browser shows a follow-up alert while the site is open. Snooze it for 10 minutes or mark it complete."
+      ]
     ],
     "contactTitle": "Prepare an enquiry",
     "patientDraft": "Prepare care enquiry",
@@ -70,7 +130,11 @@
     "reminderTitle": "Follow-up reminders",
     "reminderIntro": "Choose a date and time. Reminders are saved in this browser and appear while the site is open.",
     "reminderKind": "Follow-up type",
-    "reminderTypes": ["Appointment", "Diagnostic test", "Review"],
+    "reminderTypes": [
+      "Appointment",
+      "Diagnostic test",
+      "Review"
+    ],
     "date": "Local date and time",
     "save": "Save reminder",
     "upcoming": "Upcoming reminders",
@@ -88,52 +152,112 @@
     "title": "மருத்துவ வழிகாட்டுதல் மற்றும் நோயாளர் உதவி | மருத்துவ வழிகாட்டி",
     "description": "உங்கள் ஊரின் மருத்துவ வழிகாட்டி. மருத்துவப் பிரிவுகளை அறியவும், சந்திப்புகளையும் தொடர் சந்திப்புகளையும் திட்டமிடவும், ஒருங்கிணைப்பாளராக இணையவும்.",
     "tagline": "உங்கள் ஊரின் மருத்துவ வழிகாட்டி.",
-    "intro": "சரியான மருத்துவப் பிரிவைக் கண்டறிவது முதல் தொடர் சந்திப்பைத் திட்டமிடுவது வரை தமிழ் அல்லது ஆங்கிலத்தில் உதவி பெறுங்கள்.",
+    "intro": "சிறப்பு மருத்துவர் சந்திப்பு, இரண்டாவது மருத்துவக் கருத்து அல்லது வீடு திரும்பிய பின் தொடர் பராமரிப்பைத் திட்டமிடுங்கள். சேலத்தில் தமிழ் அல்லது ஆங்கிலத்தில் மருத்துவ வழிகாட்டுதல் பெறலாம்.",
     "heroAlt": "ஒரு வழிகாட்டி குறிப்பேட்டைப் பயன்படுத்தி நோயாளிக்குச் சந்திப்பு விவரங்களை விளக்குகிறார்.",
     "location": "சேலம், தமிழ்நாடு",
     "skip": "உள்ளடக்கத்திற்குச் செல்ல",
-    "nav": ["முகப்பு", "எங்களைப் பற்றி", "சேவைகள்", "மருத்துவப் பிரிவுகள்", "உதவி", "தொடர்பு"],
+    "nav": [
+      "முகப்பு",
+      "எங்களைப் பற்றி",
+      "சேவைகள்",
+      "மருத்துவப் பிரிவுகள்",
+      "உதவி",
+      "தொடர்பு"
+    ],
     "customers": "நோயாளிகளுக்கு",
-    "customerText": "மருத்துவப் பிரிவுகளை அறிந்து, எடுத்துச் செல்ல வேண்டியவற்றைத் திட்டமிட்டு, அடுத்த சந்திப்புக்கான கோரிக்கையைத் தயாரியுங்கள்.",
+    "customerText": "மருத்துவர் பரிந்துரை, பரிசோதனை அறிக்கை அல்லது எங்கு செல்வது என்ற கேள்வி உள்ளதா? தேவையான சேவையைத் தேர்ந்தெடுத்துத் தொடங்குங்கள்.",
     "customerAction": "மருத்துவச் சந்திப்பைத் திட்டமிட",
     "facilitators": "ஒருங்கிணைப்பாளர்களுக்கு",
-    "facilitatorText": "உங்கள் பகுதி மக்களுக்கு மருத்துவர் சந்திப்பு, பரிசோதனை மற்றும் தொடர் பராமரிப்பை ஒருங்கிணைக்க உதவுங்கள்.",
+    "facilitatorText": "உங்கள் பகுதி மக்கள் சிறப்பு மருத்துவர் சந்திப்புக்குத் தயாராகவும், சந்திப்புகளை ஏற்பாடு செய்யவும், தொடர் சந்திப்புகளை நினைவில் வைத்திருக்கவும் உதவுங்கள்.",
     "partnerAction": "மருத்துவ ஒருங்கிணைப்பாளராக இணையுங்கள்",
-    "aboutText": "மருத்துவப் பயணத்தில் பல சந்திப்புகள் இருக்கலாம். எந்தப் பிரிவை அணுகுவது, என்ன ஆவணங்கள் தேவை, எப்போது மீண்டும் செல்ல வேண்டும் என்பதைத் தெரிந்துகொள்வது நோயாளிகளுக்கும் குடும்பங்களுக்கும் உதவும்.",
-    "vision": ["எங்கள் தொலைநோக்கு", "ஒவ்வொருவரும் தங்கள் ஊரிலிருந்தே மருத்துவச் சேவைகளை எளிதாக அணுக உதவுவது."],
-    "mission": ["எங்கள் நோக்கம்", "மருத்துவர் சந்திப்பு, பரிசோதனை, தொடர் பராமரிப்பு ஆகியவற்றைத் திட்டமிட நோயாளிகளுக்கும் குடும்பங்களுக்கும் அவர்கள் பேசும் மொழியில் வழிகாட்டுவது."],
+    "aboutText": "மருத்துவரைச் சந்தித்த பின், சிறப்பு மருத்துவரைக் கண்டறியவோ, பரிசோதனைக்கு ஏற்பாடு செய்யவோ, மருத்துவமனையில் சேரத் திட்டமிடவோ வேண்டியிருக்கலாம். கேள்விகளைத் தயாரிக்கவும், கிடைக்கும் வாய்ப்புகளை ஒப்பிடவும், மருத்துவமனையுடன் ஏற்பாடுகளை உறுதி செய்யவும் மருத்துவ வழிகாட்டி உதவுவார்.",
+    "vision": [
+      "எங்கள் தொலைநோக்கு",
+      "ஒவ்வொருவரும் தங்கள் ஊரிலிருந்தே மருத்துவச் சேவைகளை எளிதாக அணுக உதவுவது."
+    ],
+    "mission": [
+      "எங்கள் நோக்கம்",
+      "மருத்துவர் சந்திப்பு, பரிசோதனை, தொடர் பராமரிப்பு ஆகியவற்றைத் திட்டமிட நோயாளிகளுக்கும் குடும்பங்களுக்கும் அவர்கள் பேசும் மொழியில் வழிகாட்டுவது."
+    ],
     "workflow": "உங்கள் மருத்துவப் பயணம்",
     "steps": [
-      ["மருத்துவமனையிலிருந்து தொடங்குங்கள்", "அடுத்த சந்திப்பு, பரிந்துரை அல்லது தொடர் பராமரிப்பு விவரங்களை மருத்துவரிடம் கேட்டுத் தெரிந்துகொள்ளுங்கள்."],
-      ["வழிகாட்டியிடம் பேசுங்கள்", "தேவையான பிரிவை அறியவும், ஆவணங்களைத் தயாரிக்கவும், சந்திப்பைத் திட்டமிடவும் உதவி பெறுங்கள்."],
-      ["மருத்துவரைச் சந்தியுங்கள்", "தேதி, இடம், எடுத்துச் செல்ல வேண்டியவை ஆகியவற்றை மருத்துவமனையுடன் உறுதி செய்யுங்கள்."],
-      ["தொடர் சந்திப்பை நினைவில் வையுங்கள்", "அடுத்த சந்திப்பு, பரிசோதனை அல்லது மறுஆய்வுக்கு நினைவூட்டலை அமைக்கலாம்."]
+      [
+        "உங்கள் மருத்துவரிடமிருந்து தொடங்குங்கள்",
+        "மருத்துவர் பரிந்துரையையும் தொடர்புடைய அறிக்கைகளையும் ஒன்றாக வைத்திருங்கள். அடுத்து என்ன செய்யச் சொன்னார்கள் என்பதைக் குறித்துக்கொள்ளுங்கள்."
+      ],
+      [
+        "மருத்துவ வழிகாட்டியிடம் பேசுங்கள்",
+        "எந்தப் பிரிவை அணுகுவது என்பதைத் தெரிந்துகொள்ளுங்கள். முதல் சந்திப்பு அல்லது இரண்டாவது மருத்துவக் கருத்துக்கான கேள்விகளைத் தயாரியுங்கள்."
+      ],
+      [
+        "சந்திப்பை உறுதி செய்யுங்கள்",
+        "சந்திப்பு நேரம், எதிர்பார்க்கப்படும் கட்டணம், எடுத்துச் செல்ல வேண்டியவை ஆகியவற்றை மருத்துவமனையிடம் கேளுங்கள். மருத்துவமனையில் சேரும் விவரங்களையும் பயண விவரங்களையும் முன்கூட்டியே உறுதி செய்யுங்கள்."
+      ],
+      [
+        "தொடர் சந்திப்பைத் திட்டமிடுங்கள்",
+        "அடுத்த சந்திப்புத் தேதியையும் மருத்துவக் குழுவின் அறிவுறுத்தல்களையும் குறித்துவையுங்கள். சந்திப்பு அல்லது பரிசோதனைக்கு நினைவூட்டல் அமைக்கலாம்."
+      ]
     ],
     "services": [
-      ["மருத்துவப் பயண வழிகாட்டுதல்", "தேவையான பிரிவைக் கண்டறிந்து, கேள்விகளையும் எடுத்துச் செல்ல வேண்டிய ஆவணங்களையும் தயார் செய்யுங்கள்."],
-      ["மருத்துவ ஒருங்கிணைப்பாளர்கள்", "மருத்துவர் சந்திப்புகளையும் அதற்கான நடைமுறை ஏற்பாடுகளையும் ஒருங்கிணைக்க உதவி."],
-      ["பரிசோதனைகள்", "மருத்துவர் பரிந்துரைத்த பரிசோதனை அல்லது ஸ்கேனை முன்பதிவு செய்யத் தயாராகுங்கள். ஆயத்தம் மற்றும் முடிவு கிடைக்கும் நேரத்தைப் பரிசோதனை மையத்துடன் உறுதி செய்யுங்கள்."],
-      ["சர்வதேச மருத்துவச் சுற்றுலா", "வெளிநாட்டு மருத்துவச் சேவைக்கான சந்திப்பு, ஆவணங்கள், பயணம், தொடர் பராமரிப்பு ஆகியவற்றைத் திட்டமிடுங்கள்."],
-      ["முதியோர் பராமரிப்பு", "மருத்துவர் சந்திப்பு, போக்குவரத்து, பராமரிப்பாளர் உதவி, தொடர் சந்திப்பு ஆகியவற்றை ஏற்பாடு செய்ய உதவி."],
-      ["நோயாளர் தொடர் பராமரிப்பு", "அடுத்த சந்திப்பு, பரிசோதனை அல்லது மறுஆய்வுக்கு நினைவூட்டலை அமைக்கலாம். அதைத் தள்ளிவைக்கவோ முடித்ததாகக் குறிக்கவோ முடியும்."]
+      [
+        "மருத்துவப் பயண வழிகாட்டுதல்",
+        "அணுக வேண்டிய பிரிவைக் கண்டறிந்து, அறிக்கைகளைத் தொகுத்து, மருத்துவர் சந்திப்பு அல்லது இரண்டாவது மருத்துவக் கருத்துக்குத் தயாராகுங்கள்."
+      ],
+      [
+        "மருத்துவ ஒருங்கிணைப்பாளர்கள்",
+        "சந்திப்பு விவரங்களை மருத்துவமனையுடன் உறுதி செய்யுங்கள். உள்நோயாளியாகச் சேர அறிவுறுத்தப்பட்டால், எடுத்துச் செல்ல வேண்டியவற்றைத் திட்டமிடுங்கள்."
+      ],
+      [
+        "பரிசோதனைகள்",
+        "மருத்துவர் பரிந்துரைத்த பரிசோதனை அல்லது ஸ்கேனை முன்பதிவு செய்யத் தயாராகுங்கள். ஆயத்தம் மற்றும் முடிவு கிடைக்கும் நேரத்தைப் பரிசோதனை மையத்துடன் உறுதி செய்யுங்கள்."
+      ],
+      [
+        "சர்வதேச மருத்துவச் சுற்றுலா",
+        "வெளிநாட்டு மருத்துவச் சேவைக்கான கோரிக்கையைத் தயாரியுங்கள். பயணத்தை முன்பதிவு செய்வதற்கு முன் தேதி, மதிப்பிடப்பட்ட கட்டணம், ஆவணங்கள், தங்குமிடம், தொடர் பராமரிப்பு ஆகியவற்றை மருத்துவமனையிடம் கேளுங்கள்."
+      ],
+      [
+        "முதியோர் பராமரிப்பு",
+        "மருத்துவர் சந்திப்பு, போக்குவரத்து, பராமரிப்பாளர் உதவி, தொடர் சந்திப்பு ஆகியவற்றை ஏற்பாடு செய்ய உதவி."
+      ],
+      [
+        "நோயாளர் தொடர் பராமரிப்பு",
+        "அடுத்த சந்திப்பு, பரிசோதனை அல்லது மறுஆய்வுக்கு நினைவூட்டலை அமைக்கலாம். அதைத் தள்ளிவைக்கவோ முடித்ததாகக் குறிக்கவோ முடியும்."
+      ]
     ],
     "reminderAction": "தொடர் சந்திப்பு நினைவூட்டலை அமைக்க",
     "specialtyTitle": "வழிகாட்டுதல் வழங்கும் மருத்துவப் பிரிவுகள்",
-    "specialtyIntro": "இந்தியாவிலும் வெளிநாடுகளிலும் கிடைக்கும் பல்துறை மருத்துவப் பிரிவுகளையும் அவற்றுடன் தொடர்புடைய நோய்கள் மற்றும் உடல்நலக் கோளாறுகளுக்கான எடுத்துக்காட்டுகளையும் பாருங்கள்.",
+    "specialtyIntro": "மருத்துவர் சந்திப்பு, இரண்டாவது மருத்துவக் கருத்து அல்லது தொடர் சந்திப்புக்கு எந்தப் பிரிவை அணுகுவது என்பதை அறியுங்கள். பிரிவு அல்லது உடல்நலத் தலைப்பைத் தமிழ் அல்லது ஆங்கிலத்தில் தேடலாம்.",
     "search": "பிரிவு, நோய் அல்லது உடல்நலக் கோளாறைத் தேடுங்கள்",
     "noResults": "பொருந்தும் பிரிவுகள் இல்லை. வேறு பிரிவு அல்லது நோயைத் தேடுங்கள்.",
     "sources": "உடல்நலத் தலைப்புகளுக்கான ஆதாரம்",
     "partnerTitle": "மருத்துவ ஒருங்கிணைப்பாளராக இணையுங்கள்",
     "partnerIntro": "உங்கள் பகுதி மக்களுக்கு மருத்துவச் சந்திப்புகளையும் தொடர் சந்திப்புகளையும் ஒருங்கிணைக்க உதவும் கூட்டாளர் திட்டத்தில் இணையுங்கள்.",
-    "partnerSteps": ["நீங்கள் பணியாற்றும் பகுதியையும் பேசும் மொழிகளையும் தெரிவியுங்கள்.", "நீங்கள் யாருக்கு உதவுகிறீர்கள், எந்த வகையில் ஒருங்கிணைக்க முடியும் என்பதைப் பகிருங்கள்.", "சந்திப்பு மாற்றங்களையும் தொடர் பராமரிப்புக் கோரிக்கைகளையும் கையாளும் முறையைத் தீர்மானியுங்கள்."],
+    "partnerSteps": [
+      "நீங்கள் பணியாற்றும் பகுதியையும் பேசும் மொழிகளையும் தெரிவியுங்கள்.",
+      "நீங்கள் யாருக்கு உதவுகிறீர்கள், எந்த வகையில் ஒருங்கிணைக்க முடியும் என்பதைப் பகிருங்கள்.",
+      "சந்திப்பு மாற்றங்களையும் தொடர் பராமரிப்புக் கோரிக்கைகளையும் கையாளும் முறையைத் தீர்மானியுங்கள்."
+    ],
     "associates": "எங்கள் இணைக் கூட்டாளர்கள்",
     "associateText": "மருத்துவமனைகள், பரிசோதனை மையங்கள் மற்றும் உள்ளூர் மருத்துவ ஒருங்கிணைப்பாளர்கள் இந்தத் திட்டத்தில் இணையலாம். உங்கள் பகுதியில் இணைந்து செயல்படுவது பற்றித் தொடர்புகொள்ளுங்கள்.",
     "partnerDraft": "கூட்டாளர் கோரிக்கையைத் தயாரிக்க",
     "helpTitle": "எப்படி உதவலாம்?",
     "faqs": [
-      ["மருத்துவரைச் சந்தித்த பிறகு தொடங்கலாமா?", "ஆம். கோரிக்கையைத் தயாரிக்கும்போது அடுத்த சந்திப்பு அல்லது பரிந்துரை விவரங்களைக் கையில் வைத்திருங்கள்."],
-      ["மருத்துவமனையை நானே தேர்வு செய்யலாமா?", "ஆம். விருப்பமான மருத்துவமனையைத் தெரிவித்து, சந்திப்பு நேரம் கிடைக்கிறதா என்பதை அவர்களிடம் உறுதி செய்யுங்கள்."],
-      ["நினைவூட்டல் எப்படி செயல்படுகிறது?", "தளம் திறந்திருக்கும் போது உலாவியில் நினைவூட்டல் தோன்றும். அதை 10 நிமிடங்களுக்குத் தள்ளிவைக்கலாம் அல்லது முடித்ததாகக் குறிக்கலாம்."]
+      [
+        "மருத்துவரைச் சந்தித்த பிறகு தொடங்கலாமா?",
+        "ஆம். கோரிக்கையைத் தயாரிக்கும்போது அடுத்த சந்திப்பு அல்லது பரிந்துரை விவரங்களைக் கையில் வைத்திருங்கள்."
+      ],
+      [
+        "மருத்துவமனையை நானே தேர்வு செய்யலாமா?",
+        "ஆம். விருப்பமான மருத்துவமனையைத் தெரிவித்து, சந்திப்பு நேரம் கிடைக்கிறதா என்பதை அவர்களிடம் உறுதி செய்யுங்கள்."
+      ],
+      [
+        "இரண்டாவது மருத்துவக் கருத்துக்குத் தயாராக முடியுமா?",
+        "ஆம். பரிந்துரை, சமீபத்திய அறிக்கைகள், தற்போது எடுத்துக்கொள்ளும் மருந்துகளின் பட்டியல் ஆகியவற்றைத் தயாராக வைத்திருங்கள். விவாதிக்க வேண்டிய முடிவுகளைக் குறித்துக்கொண்டு, வேறு என்ன தேவை என்று மருத்துவமனையிடம் கேளுங்கள்."
+      ],
+      [
+        "நினைவூட்டல் எப்படி செயல்படுகிறது?",
+        "தளம் திறந்திருக்கும் போது உலாவியில் நினைவூட்டல் தோன்றும். அதை 10 நிமிடங்களுக்குத் தள்ளிவைக்கலாம் அல்லது முடித்ததாகக் குறிக்கலாம்."
+      ]
     ],
     "contactTitle": "கோரிக்கையைத் தயாரியுங்கள்",
     "patientDraft": "மருத்துவ உதவிக் கோரிக்கையைத் தயாரிக்க",
@@ -152,7 +276,11 @@
     "reminderTitle": "தொடர் சந்திப்பு நினைவூட்டல்கள்",
     "reminderIntro": "தேதியையும் நேரத்தையும் தேர்வு செய்யுங்கள். நினைவூட்டல்கள் இந்த உலாவியில் சேமிக்கப்பட்டு, தளம் திறந்திருக்கும் போது தோன்றும்.",
     "reminderKind": "தொடர் சந்திப்பு வகை",
-    "reminderTypes": ["மருத்துவர் சந்திப்பு", "பரிசோதனை", "மறுஆய்வு"],
+    "reminderTypes": [
+      "மருத்துவர் சந்திப்பு",
+      "பரிசோதனை",
+      "மறுஆய்வு"
+    ],
     "date": "உள்ளூர் தேதி மற்றும் நேரம்",
     "save": "நினைவூட்டலைச் சேமிக்க",
     "upcoming": "வரவிருக்கும் நினைவூட்டல்கள்",
