@@ -8,6 +8,7 @@ import FollowUp from './FollowUp'
 const origin = process.env.NEXT_PUBLIC_SITE_ORIGIN || 'https://maruthuva-vazhikati.finitecoati9.chatgpt.site'
 const sections = ['home', 'about', 'services', 'specialties', 'help', 'contact']
 const hero = '/patient-guide.jpg'
+const servicePhotos = ['/patient-guide.jpg', '/facilitator-team.jpg', '/notes.jpg']
 
 export default function Landing({ lang }) {
   const copy = content[lang]
@@ -55,17 +56,17 @@ export default function Landing({ lang }) {
       }) }} />
     </Head>
     <a href="#main" className="skip">{copy.skip}</a>
-    <header className="wrap masthead">
+    <header className="site-header"><div className="wrap masthead">
       <a href="#home" className="brand">
         <i className="mark" aria-hidden="true" />
         <span><strong>{copy.brand}</strong><small lang={tamil ? 'en' : 'ta'}>{copy.otherBrand}</small></span>
       </a>
-      <nav>{sections.map((id, i) => <a key={id} href={'#' + id}>{copy.nav[i]}</a>)}</nav>
+      <nav>{sections.map((id, i) => <a key={id} href={'#' + id}>{copy.nav[i]}</a>)}<a href="#workflow">{copy.workflow}</a></nav>
       <div className="masthead-actions">
         <a className="language" href={tamil ? '/' : '/ta/'} lang={tamil ? 'en' : 'ta'}>{copy.language}</a>
         <a className="button" href="#contact">{copy.contactTitle}</a>
       </div>
-    </header>
+    </div></header>
     <main id="main">
       <section className="hero" id="home">
         <figure><img src={hero} width="1440" height="810" fetchPriority="high" alt={copy.heroAlt} /></figure>
@@ -92,24 +93,19 @@ export default function Landing({ lang }) {
         </div>
       </section>
       <section id="about" className="wrap about-section">
-        <img src="/notes.jpg" alt="" loading="lazy" />
+        <img src="/consultation.jpg" alt="" loading="lazy" />
         <div>
-          <h2>{copy.nav[1]}</h2><p>{copy.aboutText}</p>
+          <h2>{copy.nav[1]}</h2><p className="section-lede">{copy.intro}</p><p>{copy.aboutText}</p>
           <div className="about-values">
             {[copy.vision, copy.mission].map(([title, body]) => <div key={title}><h3>{title}</h3><p>{body}</p></div>)}
           </div>
         </div>
       </section>
-      <section id="workflow" className="process">
-        <div className="wrap workflow">
-          <h2>{copy.workflow}</h2>
-          <ol>{copy.steps.map(([title, body]) => <li key={title}><h3>{title}</h3><p>{body}</p></li>)}</ol>
-        </div>
-      </section>
-      <section id="services" className="wrap areas">
+      <section id="services" className="services-band"><div className="wrap areas">
         <h2>{copy.nav[2]}</h2>
         <div className="service-list">
           {copy.services.map(([title, body], index) => <article key={title}>
+            {servicePhotos[index] && <img src={servicePhotos[index]} alt="" loading="lazy" />}
             <div>
               <h3>{title}</h3><p>{body}</p>
             </div>
@@ -118,7 +114,7 @@ export default function Landing({ lang }) {
             </a>
           </article>)}
         </div>
-      </section>
+      </div></section>
       <section id="specialties" className="wrap specialty-section">
         <div className="specialty-intro">
           <div><h2>{copy.specialtyTitle}</h2><p>{copy.specialtyIntro}</p></div>
@@ -132,6 +128,15 @@ export default function Landing({ lang }) {
         </div> : <p role="status">{copy.noResults}</p>}
         <p className="source-link"><a href="https://medlineplus.gov/healthtopics.html">{copy.sources} · MedlinePlus</a></p>
       </section>
+      <section id="workflow" className="process">
+        <div className="wrap workflow">
+          <div>
+            <h2>{copy.workflow}</h2>
+            <a className="button" href="#contact">{copy.contactTitle}</a>
+          </div>
+          <ol>{copy.steps.map(([title, body]) => <li key={title}><h3>{title}</h3><p>{body}</p></li>)}</ol>
+        </div>
+      </section>
       <section id="facilitators" className="wrap partner-section">
         <div>
           <h2>{copy.partnerTitle}</h2><p>{copy.partnerIntro}</p>
@@ -139,6 +144,7 @@ export default function Landing({ lang }) {
           <a className="button" href="#contact" onClick={() => startEnquiry('facilitator', '', '')}>{copy.partnerDraft}</a>
         </div>
         <article>
+          <img src="/facilitator-team.jpg" alt="" loading="lazy" />
           <h3>{copy.associates}</h3><p>{copy.associateText}</p>
         </article>
       </section>
@@ -149,6 +155,10 @@ export default function Landing({ lang }) {
       </section>
       <Enquiry key={enquiryVersion} copy={copy} audience={audience} setAudience={setAudience} service={service} setService={setService} departments={departments} department={department} setDepartment={setDepartment} />
     </main>
-    <footer className="wrap footer"><strong>{copy.brand}</strong><span>{copy.location}</span></footer>
+    <footer className="site-footer"><div className="wrap footer">
+      <div><strong>{copy.brand}</strong><p>{copy.tagline}</p><p>{copy.location}</p></div>
+      <nav aria-label={copy.nav[0]}>{sections.slice(1).map((id, i) => <a key={id} href={'#' + id}>{copy.nav[i + 1]}</a>)}</nav>
+      <a className="button" href="#contact">{copy.contactTitle}</a>
+    </div></footer>
   </>
 }

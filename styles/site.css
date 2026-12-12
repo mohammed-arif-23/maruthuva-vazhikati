@@ -279,3 +279,74 @@ summary { padding-block: 16px; font-weight: 600; }
 
 .hero:lang(ta) h1 { letter-spacing: 0; line-height: 1.2; }
 @media (min-width: 691px) { .hero:lang(ta) h1 { font-size: clamp(2.8rem, 4.3vw, 4.8rem); } }
+
+/* Shared editorial treatment for the healthcare sections */
+.site-header { background: var(--paper); }
+.site-header .masthead { border: 0; }
+.site-header nav { gap: 4px 16px; }
+@media (min-width: 1121px) {
+  .site-header { position: sticky; top: 0; z-index: 5; border-bottom: 1px solid var(--line); }
+  main section, article[id] { scroll-margin-top: 108px; }
+}
+.audience-band .split-paths a { text-decoration: none; border-bottom: 1px solid var(--terracotta); }
+.split-paths a:hover { color: var(--terracotta); }
+.about-section, .partner-section, .reminder-section, .faq, .areas, .specialty-section, .enquiry {
+  padding-block: clamp(48px, 7vw, 104px);
+}
+.about-section { gap: clamp(28px, 7vw, 96px); }
+.about-section img, .partner-section article img { display: block; width: 100%; object-fit: cover; border-radius: 4px; }
+.about-section img { aspect-ratio: 4 / 3; }
+.about-section .section-lede { font: 500 clamp(1.15rem, 2vw, 1.55rem)/1.5 var(--display); color: var(--burgundy); }
+.about-values { grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--line); padding-top: 16px; }
+.about-values > div { border: 0; padding-left: 0; }
+.services-band { background: #fff3ee; }
+.service-list { gap: 16px; }
+.service-list article {
+  position: relative;
+  background: var(--paper);
+  min-height: 200px;
+  padding: 24px;
+  border-radius: 4px;
+  overflow: clip;
+}
+.service-list article img { width: calc(100% + 48px); margin: -24px -24px 20px; max-width: none; aspect-ratio: 2.05; object-fit: cover; }
+.service-list article:nth-child(n+4) { background: var(--peach); }
+.service-list article > div { flex: 1; }
+.service-list a { margin-top: 16px; }
+.specialty-section { border-top: 0; }
+.specialty-intro { align-items: end; }
+.directory { gap: 12px; }
+.directory article { border: 1px solid var(--line); border-radius: 4px; padding: 16px; }
+.directory article:hover { border-color: var(--terracotta); }
+.process { background: var(--burgundy); color: white; }
+.workflow { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(24px, 7vw, 96px); padding-block: clamp(48px, 7vw, 100px); }
+.workflow h2 { color: white; }
+.workflow .button { margin-top: 24px; background: var(--peach); color: var(--burgundy); }
+.workflow :focus-visible { outline-color: var(--blue); }
+.workflow ol { grid-template-columns: minmax(0, 1fr); border: 0; border-left: 2px solid var(--blue); margin: 0; gap: 24px; }
+.workflow li { padding: 0 0 0 20px; }
+.workflow li:is(:nth-child(n))::before { display: block; top: 7px; left: -7px; background: var(--blue); }
+.workflow p { color: var(--peach); }
+.partner-section { align-items: center; border-top: 0; }
+.partner-section article { padding: 16px; border-radius: 4px; }
+.partner-section article img { aspect-ratio: 16 / 9; margin-bottom: 16px; }
+.reminder-panel { border-radius: 4px; }
+.enquiry { background: var(--peach); color: var(--ink); }
+.enquiry h2 { color: var(--burgundy); }
+.enquiry-intro { color: var(--muted); margin-top: 16px; max-width: 48ch; }
+.enquiry form { background: var(--paper); border: 1px solid var(--line); padding: clamp(16px, 3vw, 32px); border-radius: 4px; }
+.enquiry .button, .audience-toggle button[aria-pressed=true] { background: var(--burgundy); color: white; border-color: var(--burgundy); }
+.enquiry .button:hover, .audience-toggle button[aria-pressed=true]:hover { background: var(--terracotta); }
+.enquiry :focus-visible { outline-color: var(--burgundy); }
+.site-footer { background: var(--burgundy); color: var(--peach); }
+.footer { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: start; gap: 24px; padding-block: 40px; }
+.footer strong { color: white; font: 500 1.5rem var(--display); }
+.footer p { margin-top: 8px; }
+.footer nav { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px 20px; }
+.footer .button { color: var(--burgundy); background: var(--peach); }
+.footer :focus-visible { outline-color: var(--blue); }
+@media (max-width: 690px) {
+  .workflow, .footer { grid-template-columns: minmax(0, 1fr); }
+  .about-values { grid-template-columns: minmax(0, 1fr); }
+  .footer .button { justify-self: start; }
+}

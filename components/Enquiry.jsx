@@ -36,6 +36,7 @@ export default function Enquiry({ copy, audience, setAudience, service, setServi
       <div className="wrap enquiry-grid">
         <div>
           <h2>{copy.contactTitle}</h2>
+          <p className="enquiry-intro">{copy.intro}</p>
           <div className="audience-toggle">
             <button type="button" aria-pressed={!partner} onClick={() => selectAudience('customer')}>{copy.customers}</button>
             <button type="button" aria-pressed={partner} onClick={() => selectAudience('facilitator')}>{copy.facilitators}</button>
