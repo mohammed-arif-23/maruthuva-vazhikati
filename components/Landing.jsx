@@ -61,19 +61,25 @@ export default function Landing({ lang }) {
         <span><strong>{copy.brand}</strong><small lang={tamil ? 'en' : 'ta'}>{copy.otherBrand}</small></span>
       </a>
       <nav>{sections.map((id, i) => <a key={id} href={'#' + id}>{copy.nav[i]}</a>)}</nav>
-      <a className="language" href={tamil ? '/' : '/ta/'} lang={tamil ? 'en' : 'ta'}>{copy.language}</a>
+      <div className="masthead-actions">
+        <a className="language" href={tamil ? '/' : '/ta/'} lang={tamil ? 'en' : 'ta'}>{copy.language}</a>
+        <a className="button" href="#contact">{copy.contactTitle}</a>
+      </div>
     </header>
     <main id="main">
       <section className="hero" id="home">
+        <figure><img src={hero} width="1440" height="810" fetchPriority="high" alt={copy.heroAlt} /></figure>
         <div className="wrap">
           <div className="hero-intro">
             <p className="location">{copy.location}</p>
             <h1>{copy.tagline}</h1>
             <p className="lede">{copy.intro}</p>
+            <a className="button hero-cta" href="#workflow">{copy.customerAction}</a>
           </div>
-          <div className="hero-spread">
-            <figure><img src={hero} width="1440" height="810" fetchPriority="high" alt={copy.heroAlt} /></figure>
-            <div className="split-paths">
+        </div>
+      </section>
+      <section className="audience-band">
+        <div className="wrap split-paths">
               <article id="customers">
                 <h2>{copy.customers}</h2>
                 <p>{copy.customerText}</p>
@@ -84,14 +90,15 @@ export default function Landing({ lang }) {
                 <p>{copy.facilitatorText}</p>
                 <a href="#facilitators">{copy.partnerAction}</a>
               </article>
-            </div>
-          </div>
         </div>
       </section>
       <section id="about" className="wrap about-section">
-        <div><h2>{copy.nav[1]}</h2><p>{copy.aboutText}</p></div>
-        <div className="about-values">
-          {[copy.vision, copy.mission].map(([title, body]) => <div key={title}><h3>{title}</h3><p>{body}</p></div>)}
+        <img src="/notes.jpg" alt="" loading="lazy" />
+        <div>
+          <h2>{copy.nav[1]}</h2><p>{copy.aboutText}</p>
+          <div className="about-values">
+            {[copy.vision, copy.mission].map(([title, body]) => <div key={title}><h3>{title}</h3><p>{body}</p></div>)}
+          </div>
         </div>
       </section>
       <section id="workflow" className="process">
@@ -101,10 +108,7 @@ export default function Landing({ lang }) {
         </div>
       </section>
       <section id="services" className="wrap areas">
-        <div className="services-intro">
-          <h2>{copy.nav[2]}</h2>
-          <img src="/notes.jpg" alt="" loading="lazy" />
-        </div>
+        <h2>{copy.nav[2]}</h2>
         <div className="service-list">
           {copy.services.map(([title, body], index) => <article key={title}>
             <div>
