@@ -64,25 +64,29 @@ export default function Landing({ lang }) {
       <a className="language" href={tamil ? '/' : '/ta/'} lang={tamil ? 'en' : 'ta'}>{copy.language}</a>
     </header>
     <main id="main">
-      <section className="wrap hero" id="home">
-        <div>
-          <p className="location">{copy.location}</p>
-          <h1>{copy.tagline}</h1>
-          <p className="lede">{copy.intro}</p>
-          <div className="hero-actions">
-            <a href="#customers" className="button">{copy.customers}</a>
-            <a href="#facilitators" className="button secondary">{copy.facilitators}</a>
+      <section className="hero" id="home">
+        <div className="wrap">
+          <div className="hero-intro">
+            <p className="location">{copy.location}</p>
+            <h1>{copy.tagline}</h1>
+            <p className="lede">{copy.intro}</p>
+          </div>
+          <div className="hero-spread">
+            <figure><img src={hero} width="1440" height="810" fetchPriority="high" alt={copy.heroAlt} /></figure>
+            <div className="split-paths">
+              <article id="customers">
+                <h2>{copy.customers}</h2>
+                <p>{copy.customerText}</p>
+                <a href="#workflow">{copy.customerAction}</a>
+              </article>
+              <article>
+                <h2>{copy.facilitators}</h2>
+                <p>{copy.facilitatorText}</p>
+                <a href="#facilitators">{copy.partnerAction}</a>
+              </article>
+            </div>
           </div>
         </div>
-        <figure><img src={hero} width="1440" height="810" fetchPriority="high" alt={copy.heroAlt} /></figure>
-      </section>
-      <section className="wrap split-paths" aria-label={copy.customerAction}>
-        <article id="customers">
-          <h2>{copy.customers}</h2><p>{copy.customerText}</p><a href="#workflow">{copy.customerAction}</a>
-        </article>
-        <article>
-          <h2>{copy.facilitators}</h2><p>{copy.facilitatorText}</p><a href="#facilitators">{copy.partnerAction}</a>
-        </article>
       </section>
       <section id="about" className="wrap about-section">
         <div><h2>{copy.nav[1]}</h2><p>{copy.aboutText}</p></div>
@@ -97,16 +101,18 @@ export default function Landing({ lang }) {
         </div>
       </section>
       <section id="services" className="wrap areas">
-        <h2>{copy.nav[2]}</h2>
-        <div className="masonry">
+        <div className="services-intro">
+          <h2>{copy.nav[2]}</h2>
+          <img src="/notes.jpg" alt="" loading="lazy" />
+        </div>
+        <div className="service-list">
           {copy.services.map(([title, body], index) => <article key={title}>
-            {index === 0 && <img src="/notes.jpg" alt="" loading="lazy" />}
             <div>
               <h3>{title}</h3><p>{body}</p>
-              <a href={index === 5 ? '#reminders' : '#contact'} onClick={index === 5 ? undefined : () => startEnquiry('customer', title, '')}>
-                {index === 5 ? copy.reminderAction : copy.patientDraft}
-              </a>
             </div>
+            <a href={index === 5 ? '#reminders' : '#contact'} onClick={index === 5 ? undefined : () => startEnquiry('customer', title, '')}>
+              {index === 5 ? copy.reminderAction : copy.patientDraft}
+            </a>
           </article>)}
         </div>
       </section>
