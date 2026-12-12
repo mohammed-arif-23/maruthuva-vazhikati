@@ -71,11 +71,10 @@ export default function Landing({ lang }) {
         <figure><img src={hero} width="1440" height="810" fetchPriority="high" alt={copy.heroAlt} /></figure>
         <div className="wrap">
           <div className="hero-intro">
-            <p className="location">{copy.location}</p>
-            <h1>{copy.tagline}</h1>
-            <p className="lede">{copy.intro}</p>
-            <a className="button hero-cta" href="#workflow">{copy.customerAction}</a>
+            <h1>{copy.brand}</h1>
+            <p className="hero-tagline">{copy.tagline}</p>
           </div>
+          <a className="button hero-cta" href="#workflow">{copy.customerAction}</a>
         </div>
       </section>
       <section className="audience-band">
